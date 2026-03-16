@@ -4,7 +4,6 @@
 #include <fcntl.h>
 #include <unistd.h>
 #include <sys/mman.h>
-#include <sys/stat.h>
 
 #define BITMAP_SIZE (1ULL << 31)   // 1 GB (2 bits × 2^32)
 
